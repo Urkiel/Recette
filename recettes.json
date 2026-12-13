@@ -1,0 +1,257 @@
+[
+ {
+  "semaine": "Semaine du 14 décembre 2026",
+  "recettes": [
+   {
+    "jour": "Lundi",
+    "repas": "Midi",
+    "titre": "Croque-monsieur et salade verte",
+    "portions": "2 personnes",
+    "prep": "5 min",
+    "cuisson": "8 min",
+    "difficulte": "Facile",
+    "ingredients": [
+     "8 tranches de pain de mie",
+     "2 tranches de jambon",
+     "80 g d'emmental râpé",
+     "20 g de beurre",
+     "1 cuillère à café de moutarde (facultatif)",
+     "½ salade laitue + vinaigrette maison (huile, moutarde, sel, poivre)"
+    ],
+    "etapes": [
+     "Beurrer légèrement l'extérieur des 8 tranches de pain de mie.",
+     "Sur 4 tranches (côté non beurré) : un peu de moutarde, ½ tranche de jambon et un peu d'emmental. Refermer avec les 4 autres tranches, beurre vers l'extérieur.",
+     "Parsemer le reste d'emmental sur le dessus.",
+     "Cuire à la poêle 3-4 min par face à feu moyen, ou 8 min au four à 220 °C (grill).",
+     "Servir avec la salade."
+    ],
+    "astuce": "Utiliser 2 tranches de jambon seulement : les 2 autres servent au riz cantonais de jeudi."
+   },
+   {
+    "jour": "Lundi",
+    "repas": "Soir",
+    "titre": "Hachis parmentier maison",
+    "portions": "4 parts (2 ce soir + 2 pour mardi midi)",
+    "prep": "20 min",
+    "cuisson": "45 min",
+    "difficulte": "Facile",
+    "ingredients": [
+     "1 kg de pommes de terre",
+     "400 g de viande hachée 15 %",
+     "1 gros oignon",
+     "1 gousse d'ail",
+     "20 cl de lait",
+     "30 g de beurre",
+     "60 g d'emmental râpé",
+     "Thym, muscade, sel, poivre"
+    ],
+    "etapes": [
+     "Éplucher les pommes de terre, les couper en morceaux et les cuire 20 min dans l'eau salée.",
+     "Pendant ce temps, faire revenir l'oignon et l'ail émincés dans un filet d'huile, ajouter la viande, émietter et cuire 8 min. Saler, poivrer, ajouter le thym.",
+     "Égoutter les pommes de terre, les écraser avec le lait chaud, le beurre, une pincée de muscade, sel et poivre.",
+     "Dans un plat : la viande au fond, la purée par-dessus, l'emmental sur le dessus.",
+     "Enfourner 20 min à 200 °C, jusqu'à ce que le dessus soit doré."
+    ],
+    "astuce": "Faire la recette dans 2 plats : un pour ce soir, un pour mardi midi (5 min au micro-ondes ou 15 min au four). Le hachis se congèle très bien."
+   },
+   {
+    "jour": "Mardi",
+    "repas": "Midi",
+    "reste": "Hachis parmentier (reste de lundi soir)"
+   },
+   {
+    "jour": "Mardi",
+    "repas": "Soir",
+    "titre": "Cuisses de poulet rôties, carottes et pommes de terre",
+    "portions": "2 personnes (+ 1 à 2 cuisses pour les wraps de mercredi)",
+    "prep": "15 min",
+    "cuisson": "50 min",
+    "difficulte": "Facile",
+    "ingredients": [
+     "Toutes les cuisses de poulet (1 kg)",
+     "600 g de carottes",
+     "800 g de pommes de terre",
+     "1 oignon",
+     "3 gousses d'ail en chemise",
+     "3 cuillères à soupe d'huile",
+     "Thym, sel, poivre"
+    ],
+    "etapes": [
+     "Préchauffer le four à 200 °C.",
+     "Couper les carottes en bâtonnets, les pommes de terre en quartiers et l'oignon en lamelles.",
+     "Tout mettre dans un grand plat avec l'ail, l'huile, le thym, sel et poivre. Mélanger.",
+     "Poser les cuisses de poulet sur les légumes, peau vers le haut, saler et poivrer.",
+     "Enfourner 45-50 min en arrosant une fois avec le jus à mi-cuisson. La peau doit être bien dorée."
+    ],
+    "astuce": "Garder 1 à 2 cuisses : effilocher la viande à froid et la mettre au frigo pour les wraps de mercredi midi."
+   },
+   {
+    "jour": "Mercredi",
+    "repas": "Midi",
+    "titre": "Wraps au poulet, carottes râpées et sauce yaourt",
+    "portions": "2 personnes",
+    "prep": "10 min",
+    "cuisson": "1 min",
+    "difficulte": "Très facile",
+    "ingredients": [
+     "4 tortillas de blé",
+     "Le poulet effiloché de la veille",
+     "2 carottes",
+     "Quelques feuilles de salade",
+     "2 yaourts nature",
+     "1 cuillère à café de moutarde, 1 gousse d'ail (facultatif), sel, poivre",
+     "40 g d'emmental râpé (facultatif)"
+    ],
+    "etapes": [
+     "Mélanger les yaourts avec la moutarde, l'ail râpé, sel et poivre : c'est la sauce.",
+     "Râper les carottes, laver la salade.",
+     "Réchauffer les tortillas 20 secondes à la poêle ou au micro-ondes.",
+     "Garnir : sauce, poulet, carottes, salade, un peu d'emmental. Rouler bien serré.",
+     "Couper en deux et servir."
+    ],
+    "astuce": "Le poulet peut être réchauffé 1 min à la poêle avec une pincée de curry pour changer."
+   },
+   {
+    "jour": "Mercredi",
+    "repas": "Soir",
+    "titre": "Spaghetti carbonara (repas rapide)",
+    "portions": "2 personnes",
+    "prep": "5 min",
+    "cuisson": "10 min",
+    "difficulte": "Facile",
+    "ingredients": [
+     "250 g de spaghetti",
+     "100 g de lardons fumés",
+     "2 œufs + 1 jaune",
+     "10 cl de crème fraîche épaisse",
+     "40 g d'emmental râpé",
+     "Poivre (beaucoup), un peu de sel"
+    ],
+    "etapes": [
+     "Cuire les spaghetti dans une grande casserole d'eau salée (temps indiqué sur le paquet).",
+     "Pendant ce temps, faire dorer les lardons à sec dans une poêle.",
+     "Dans un bol, battre les œufs, le jaune, la crème, l'emmental et beaucoup de poivre.",
+     "Égoutter les pâtes en gardant un petit verre d'eau de cuisson. Les verser dans la poêle des lardons, hors du feu.",
+     "Ajouter le mélange aux œufs et remuer vite, avec un peu d'eau de cuisson si c'est trop épais. Servir aussitôt."
+    ],
+    "astuce": "Hors du feu, sinon les œufs cuisent en omelette. Cuire 150 g de riz en même temps pour le riz cantonais de demain."
+   },
+   {
+    "jour": "Jeudi",
+    "repas": "Midi",
+    "titre": "Riz cantonais",
+    "portions": "2 personnes",
+    "prep": "5 min",
+    "cuisson": "10 min",
+    "difficulte": "Facile",
+    "ingredients": [
+     "150 g de riz cru (ou 450 g de riz cuit de la veille)",
+     "2 tranches de jambon",
+     "2 œufs",
+     "150 g de petits pois en conserve (égouttés)",
+     "½ oignon",
+     "2 cuillères à soupe de sauce soja",
+     "1 pincée de curry, huile"
+    ],
+    "etapes": [
+     "Si le riz n'est pas cuit : le cuire, l'égoutter et l'étaler pour qu'il refroidisse (le riz de la veille est meilleur).",
+     "Battre les œufs et les cuire en omelette fine dans une grande poêle huilée. Réserver et couper en lanières.",
+     "Faire revenir l'oignon émincé 2 min, ajouter le jambon en dés et les petits pois.",
+     "Ajouter le riz, la sauce soja et le curry. Faire sauter 4-5 min à feu vif en remuant.",
+     "Remettre l'omelette, mélanger et servir."
+    ],
+    "astuce": "Le reste de petits pois se garde 2 jours au frigo dans une boîte fermée."
+   },
+   {
+    "jour": "Jeudi",
+    "repas": "Soir",
+    "titre": "Curry de pois chiches et butternut au lait de coco",
+    "portions": "6 parts (2 ce soir, 2 vendredi midi, 2 au congélateur)",
+    "prep": "15 min",
+    "cuisson": "30 min",
+    "difficulte": "Facile",
+    "ingredients": [
+     "1 courge butternut (environ 1 kg)",
+     "2 boîtes de pois chiches (530 g) égouttées",
+     "1 boîte de tomates pelées",
+     "40 cl de lait de coco",
+     "1 gros oignon, 2 gousses d'ail",
+     "2 cuillères à soupe de curry",
+     "1 bouillon cube, sel, poivre, huile",
+     "250 g de riz"
+    ],
+    "etapes": [
+     "Éplucher la butternut, retirer les graines, la couper en cubes de 2 cm.",
+     "Faire revenir l'oignon et l'ail émincés dans l'huile 3 min, ajouter le curry et remuer 1 min.",
+     "Ajouter la butternut, les tomates écrasées, le lait de coco et le bouillon cube émietté. Couvrir et cuire 20 min.",
+     "Ajouter les pois chiches et cuire encore 10 min à découvert. La courge doit être fondante.",
+     "Pendant ce temps, cuire le riz. Servir le curry sur le riz."
+    ],
+    "astuce": "Congeler 2 parts dans une boîte : elles se gardent 3 mois. Décongeler la veille au frigo."
+   },
+   {
+    "jour": "Vendredi",
+    "repas": "Midi",
+    "reste": "Curry de pois chiches et butternut (reste de jeudi soir)"
+   },
+   {
+    "jour": "Vendredi",
+    "repas": "Soir",
+    "titre": "Quiche lorraine maison et salade",
+    "portions": "1 quiche (½ ce soir, ½ samedi midi)",
+    "prep": "10 min",
+    "cuisson": "35 min",
+    "difficulte": "Facile",
+    "ingredients": [
+     "1 pâte brisée",
+     "100 g de lardons fumés",
+     "3 œufs",
+     "20 cl de crème fraîche épaisse",
+     "20 cl de lait",
+     "80 g d'emmental râpé",
+     "Muscade, poivre (peu de sel)",
+     "½ salade laitue"
+    ],
+    "etapes": [
+     "Préchauffer le four à 200 °C. Dérouler la pâte dans un moule avec son papier et piquer le fond à la fourchette.",
+     "Faire dorer les lardons à sec 3 min et les répartir sur la pâte.",
+     "Battre les œufs, la crème, le lait, l'emmental, la muscade et le poivre.",
+     "Verser sur les lardons.",
+     "Enfourner 30-35 min, jusqu'à ce que la quiche soit dorée et prise. Servir avec la salade."
+    ],
+    "astuce": "Laisser la moitié refroidir, la couvrir et la garder au frigo pour samedi midi : 10 min au four à 180 °C."
+   },
+   {
+    "jour": "Samedi",
+    "repas": "Midi",
+    "reste": "Quiche lorraine (reste de vendredi soir)"
+   },
+   {
+    "jour": "Samedi",
+    "repas": "Soir",
+    "titre": "Saucisses de Toulouse mijotées aux lentilles et carottes",
+    "portions": "2 personnes (2 saucisses chacun)",
+    "prep": "15 min",
+    "cuisson": "40 min",
+    "difficulte": "Facile",
+    "ingredients": [
+     "4 saucisses de Toulouse (congeler les 2 autres)",
+     "250 g de lentilles vertes",
+     "3 carottes",
+     "1 oignon, 1 gousse d'ail",
+     "1 bouillon cube",
+     "Thym, 1 feuille de laurier si tu en as",
+     "1 cuillère à café de moutarde, poivre"
+    ],
+    "etapes": [
+     "Faire dorer les saucisses 5 min dans une cocotte avec un filet d'huile, puis les sortir.",
+     "Dans la même cocotte, faire revenir l'oignon, l'ail et les carottes en rondelles 3 min.",
+     "Ajouter les lentilles rincées, le thym, le laurier et le bouillon cube, puis couvrir d'eau (environ 3 fois le volume des lentilles).",
+     "Remettre les saucisses, couvrir et laisser mijoter 30 min à feu doux. Ajouter de l'eau si ça accroche.",
+     "Hors du feu, ajouter la moutarde et le poivre. Saler seulement à la fin (les saucisses sont déjà salées)."
+    ],
+    "astuce": "Les 2 saucisses en trop se congèlent crues, une par sachet : parfait pour un repas la semaine prochaine."
+   }
+  ]
+ }
+]
