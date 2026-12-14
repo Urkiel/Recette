@@ -5,6 +5,251 @@
    {
     "jour": "Lundi",
     "repas": "Midi",
+    "titre": "Omelette aux champignons et carottes râpées",
+    "portions": "2 personnes",
+    "prep": "5 min",
+    "cuisson": "8 min",
+    "difficulte": "Très facile",
+    "ingredients": [
+     "4 œufs",
+     "200 g de champignons de Paris (la moitié de la barquette)",
+     "2 carottes",
+     "1 cuillère à café de moutarde + 2 cuillères à soupe d'huile (vinaigrette)",
+     "Huile, sel, poivre"
+    ],
+    "etapes": [
+     "Râper les carottes et les assaisonner avec la vinaigrette (moutarde, huile, sel, poivre).",
+     "Émincer les champignons et les faire revenir 4 min dans une poêle huilée, jusqu'à ce qu'ils ne rendent plus d'eau.",
+     "Battre les œufs avec sel et poivre.",
+     "Verser les œufs sur les champignons, cuire 3-4 min à feu moyen en ramenant les bords vers le centre.",
+     "Plier l'omelette en deux et servir avec les carottes râpées."
+    ],
+    "astuce": "Garder l'autre moitié des champignons pour la pizza de samedi."
+   },
+   {
+    "jour": "Lundi",
+    "repas": "Soir",
+    "titre": "Tartiflette et salade",
+    "portions": "4 parts (2 ce soir + 2 pour mardi midi)",
+    "prep": "20 min",
+    "cuisson": "50 min",
+    "difficulte": "Facile",
+    "ingredients": [
+     "1 kg de pommes de terre",
+     "2 reblochons (2 × 240 g)",
+     "200 g de lardons fumés",
+     "2 oignons",
+     "20 cl de crème fraîche épaisse",
+     "½ salade laitue + vinaigrette",
+     "Sel, poivre"
+    ],
+    "etapes": [
+     "Cuire les pommes de terre entières avec la peau 20 min dans l'eau salée. Les éplucher et les couper en rondelles.",
+     "Préchauffer le four à 200 °C.",
+     "Faire revenir les oignons émincés et les lardons 8 min à la poêle, sans matière grasse.",
+     "Dans un plat : pommes de terre, lardons-oignons, crème, poivre. Mélanger.",
+     "Couper les reblochons en deux dans l'épaisseur et les poser croûte vers le haut.",
+     "Enfourner 25 min, jusqu'à ce que le fromage soit fondu et doré. Servir avec la salade."
+    ],
+    "astuce": "Faire 2 plats ou mettre 2 parts de côté dans une boîte pour mardi midi (15 min au four ou 4 min au micro-ondes)."
+   },
+   {
+    "jour": "Mardi",
+    "repas": "Midi",
+    "reste": "Tartiflette + salade (reste de lundi soir)"
+   },
+   {
+    "jour": "Mardi",
+    "repas": "Soir",
+    "titre": "Sauté de porc à la moutarde, carottes et potimarron, riz",
+    "portions": "4 parts (2 ce soir + 2 pour mercredi midi)",
+    "prep": "15 min",
+    "cuisson": "45 min",
+    "difficulte": "Facile",
+    "ingredients": [
+     "500 g de sauté de porc",
+     "1 potimarron",
+     "4 carottes",
+     "1 oignon",
+     "2 cuillères à soupe de moutarde",
+     "20 cl de crème fraîche épaisse",
+     "1 bouillon cube",
+     "300 g de riz",
+     "Thym, huile, sel, poivre"
+    ],
+    "etapes": [
+     "Couper le potimarron en cubes de 3 cm (pas besoin de l'éplucher, retirer les graines) et les carottes en rondelles.",
+     "Faire dorer la viande 5 min dans une cocotte huilée, puis ajouter l'oignon émincé 2 min.",
+     "Ajouter les carottes, le thym, le bouillon cube émietté et 30 cl d'eau. Couvrir et laisser mijoter 25 min.",
+     "Ajouter le potimarron et cuire encore 15 min.",
+     "Hors du feu, ajouter la moutarde et la crème. Saler, poivrer.",
+     "Pendant la cuisson, cuire les 300 g de riz."
+    ],
+    "astuce": "Garder 2 parts de sauté et la moitié du riz pour mercredi midi. Les parts en trop se congèlent."
+   },
+   {
+    "jour": "Mercredi",
+    "repas": "Midi",
+    "reste": "Sauté de porc et riz (reste de mardi soir)"
+   },
+   {
+    "jour": "Mercredi",
+    "repas": "Soir",
+    "titre": "Penne au jambon, tomate et emmental (repas rapide)",
+    "portions": "4 parts (2 ce soir + 2 pour le gratin de jeudi midi)",
+    "prep": "5 min",
+    "cuisson": "12 min",
+    "difficulte": "Très facile",
+    "ingredients": [
+     "500 g de penne (tout le paquet)",
+     "4 tranches de jambon",
+     "2 boîtes de purée de tomates (2 × 200 g)",
+     "100 g d'emmental râpé",
+     "1 gousse d'ail, thym, huile, sel, poivre"
+    ],
+    "etapes": [
+     "Cuire les penne dans une grande casserole d'eau salée (temps indiqué sur le paquet).",
+     "Pendant ce temps, faire revenir l'ail haché 1 min dans un filet d'huile, ajouter la purée de tomates et le thym, et laisser mijoter 8 min.",
+     "Ajouter le jambon coupé en lanières dans la sauce.",
+     "Égoutter les pâtes, les mélanger avec la sauce.",
+     "Servir avec la moitié de l'emmental."
+    ],
+    "astuce": "Garder la moitié des penne en sauce et le reste d'emmental pour le gratin de jeudi midi."
+   },
+   {
+    "jour": "Jeudi",
+    "repas": "Midi",
+    "titre": "Gratin de penne au jambon",
+    "portions": "2 personnes",
+    "prep": "2 min",
+    "cuisson": "10 min",
+    "difficulte": "Très facile",
+    "ingredients": [
+     "Les penne au jambon de mercredi soir",
+     "50 g d'emmental râpé",
+     "2 cuillères à soupe de crème fraîche"
+    ],
+    "etapes": [
+     "Allumer le four en position grill (ou 220 °C).",
+     "Mettre les penne dans un plat, ajouter la crème et mélanger.",
+     "Couvrir d'emmental.",
+     "Enfourner 8-10 min, jusqu'à ce que le dessus soit gratiné."
+    ],
+    "astuce": "Sans four : 3 min au micro-ondes, avec l'emmental ajouté à la fin."
+   },
+   {
+    "jour": "Jeudi",
+    "repas": "Soir",
+    "titre": "Chili con carne, riz",
+    "portions": "4 parts (2 ce soir + 2 pour vendredi midi)",
+    "prep": "10 min",
+    "cuisson": "40 min",
+    "difficulte": "Facile",
+    "ingredients": [
+     "350 g de viande hachée 15 %",
+     "1 gros oignon, 2 gousses d'ail",
+     "3 boîtes de pulpe de tomate en dés (3 × 383 g)",
+     "500 g de haricots rouges égouttés",
+     "2 cuillères à café d'épices chili",
+     "1 bouillon cube",
+     "250 g de riz",
+     "Huile, sel, poivre"
+    ],
+    "etapes": [
+     "Faire revenir l'oignon et l'ail émincés 3 min dans l'huile.",
+     "Ajouter la viande, émietter et cuire 5 min.",
+     "Ajouter les épices chili et remuer 1 min.",
+     "Ajouter la pulpe de tomate et le bouillon cube émietté. Laisser mijoter 20 min à feu doux.",
+     "Ajouter les haricots rouges rincés et cuire encore 10 min.",
+     "Pendant ce temps, cuire le riz. Servir le chili sur le riz."
+    ],
+    "astuce": "Garder 2 parts pour vendredi midi. Le chili est encore meilleur réchauffé, et se congèle bien."
+   },
+   {
+    "jour": "Vendredi",
+    "repas": "Midi",
+    "reste": "Chili con carne et riz (reste de jeudi soir)"
+   },
+   {
+    "jour": "Vendredi",
+    "repas": "Soir",
+    "titre": "Saumon à la crème, fondue de poireaux, pommes de terre vapeur",
+    "portions": "2 personnes (+ la moitié gardée pour samedi midi)",
+    "prep": "15 min",
+    "cuisson": "25 min",
+    "difficulte": "Facile",
+    "ingredients": [
+     "500 g de pavés de saumon",
+     "1 kg de poireaux (la botte)",
+     "1 kg de pommes de terre",
+     "20 cl de crème fraîche épaisse",
+     "Beurre ou huile, sel, poivre"
+    ],
+    "etapes": [
+     "Éplucher les pommes de terre, les couper en gros morceaux et les cuire 20 min à la vapeur ou dans l'eau salée.",
+     "Couper les poireaux en fines rondelles, bien les rincer.",
+     "Les faire fondre 15 min à feu doux dans une poêle avec un peu de beurre et un fond d'eau, à couvert. Ajouter la moitié de la crème, saler, poivrer.",
+     "Cuire le saumon 4 min par face dans une autre poêle, côté peau d'abord.",
+     "Ajouter le reste de crème autour du saumon, laisser chauffer 1 min. Servir avec les poireaux et les pommes de terre."
+    ],
+    "astuce": "Tout cuire en double : mettre la moitié du saumon, des poireaux et des pommes de terre au frigo pour le parmentier de samedi midi."
+   },
+   {
+    "jour": "Samedi",
+    "repas": "Midi",
+    "titre": "Parmentier express saumon-poireaux",
+    "portions": "2 personnes",
+    "prep": "5 min",
+    "cuisson": "15 min",
+    "difficulte": "Très facile",
+    "ingredients": [
+     "Le saumon, les poireaux et les pommes de terre de vendredi soir",
+     "50 g d'emmental râpé",
+     "Un peu de lait, muscade, sel, poivre"
+    ],
+    "etapes": [
+     "Préchauffer le four à 200 °C.",
+     "Écraser les pommes de terre à la fourchette avec un peu de lait, une pincée de muscade, sel et poivre.",
+     "Émietter le saumon et le mélanger aux poireaux au fond d'un plat.",
+     "Couvrir de purée, puis d'emmental.",
+     "Enfourner 15 min, en finissant 2 min sous le grill."
+    ],
+    "astuce": "Au micro-ondes : 4 min, puis 2 min de grill si le four en a un."
+   },
+   {
+    "jour": "Samedi",
+    "repas": "Soir",
+    "titre": "Pizza maison jambon, champignons, mozzarella et salade",
+    "portions": "2 personnes",
+    "prep": "10 min",
+    "cuisson": "15 min",
+    "difficulte": "Facile",
+    "ingredients": [
+     "1 pâte à pizza rectangle (385 g)",
+     "1 boîte de purée de tomates (200 g)",
+     "4 tranches de jambon",
+     "200 g de champignons de Paris",
+     "150 g de mozzarella râpée",
+     "½ salade laitue + vinaigrette",
+     "Thym, huile, sel, poivre"
+    ],
+    "etapes": [
+     "Préchauffer le four à 230 °C.",
+     "Dérouler la pâte sur la plaque avec son papier.",
+     "Étaler la purée de tomates assaisonnée de thym, sel et poivre.",
+     "Répartir le jambon en morceaux et les champignons en fines lamelles, puis la mozzarella.",
+     "Ajouter un filet d'huile et enfourner 12-15 min, jusqu'à ce que les bords soient dorés. Servir avec la salade."
+    ],
+    "astuce": "Desserts de la semaine : pommes, clémentines et yaourts."
+   }
+  ]
+ },
+ {
+  "semaine": "Semaine du 7 décembre 2026",
+  "recettes": [
+   {
+    "jour": "Lundi",
+    "repas": "Midi",
     "titre": "Croque-monsieur et salade verte",
     "portions": "2 personnes",
     "prep": "5 min",
